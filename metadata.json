@@ -1,0 +1,6 @@
+{
+  "name": "FormaMod — Gestion de Formations Modulaires",
+  "description": "Application de gestion de formations modulaires combinant GridView, ListView et synchronisation des étudiants via Provider.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
